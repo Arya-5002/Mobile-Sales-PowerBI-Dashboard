@@ -1,5 +1,7 @@
 # 📱 Mobile Sales Dashboard | Power BI
 
+![Dashboard](Images/sales_dashboard.png)
+
 ## 📌 Project Overview
 
 An interactive Power BI dashboard developed to analyze mobile phone sales across different brands, cities, payment methods, and customer ratings. The dashboard enables business users to monitor KPIs and uncover sales trends through interactive visualizations.
@@ -32,9 +34,6 @@ An interactive Power BI dashboard developed to analyze mobile phone sales across
 
 # Dashboard Preview
 
-## Main Dashboard
-
-![Dashboard](Images/sales_dashboard.png)
 
 ## Product Performance
 
